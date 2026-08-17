@@ -1,0 +1,12 @@
+flask
+pandas
+nltk
+vaderSentiment
+transformers
+torch
+wordcloud
+matplotlib
+PyPDF2
+python-docx
+openpyxl
+xhtml2pdf
